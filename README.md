@@ -1,5 +1,8 @@
 # Bus Schedule Optimizer
 
+> **Browser preview:** [Bus allocation optimizer preview](https://alishah1029384756.github.io/AliShah1029384756/demos/#bus) — standalone sample-data preview; not connected to the original backend.
+
+
 ![Course](https://img.shields.io/badge/Course-Operations%20Research-0ea5e9)
 ![App](https://img.shields.io/badge/App-Pygame%20Desktop-16a34a)
 
